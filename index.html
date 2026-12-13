@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Appointment Booker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Clinic Appointment Booker</h1>
+    <nav>
+        <a href="#book">Book</a>
+        <a href="#staff">Staff</a>
+    </nav>
+</header>
+
+<main>
+    <section id="book">
+        <h2>Book an Appointment</h2>
+        <form id="bookingForm">
+            <label for="name">Full name</label>
+            <input type="text" id="name" required>
+
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" required>
+
+            <label for="date">Preferred date</label>
+            <input type="date" id="date" required>
+
+            <label for="reason">Reason for visit</label>
+            <textarea id="reason" rows="3" required></textarea>
+
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <section id="staff">
+        <h2>All Appointments</h2>
+        <input type="text" id="search" placeholder="Search by name or date">
+        <ul id="appointmentList"></ul>
+    </section>
+</main>
+
+<footer>
+    <p>Clinic Appointment Booker</p>
+</footer>
+
+
+ <script src="script.js"></script>
+</body>
+</html>
